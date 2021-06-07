@@ -9,13 +9,13 @@ Plance is a powerful but minimal tool that will help you to organize and build y
 Though it is not necessary, I recommend you to put your projects into a Workspace folder just to keep things organized.
 Navigate to that folder and use the Plance command: `plance new <project name> [-t type]`
 
-This will create a new directory with a `src` folder, a README, and the Plance Info files. If you specify a project type (C or C++) a "Hello World!" example will be created in the directory which contains the source files.
+This will create a new directory with a `src` folder, a README, and the Plance Info files. If you specify a project type (C or C++), a "Hello World!" example will be created in the directory which contains the source files.
 
 If you need a folder not to match the project name, use `plance new <project name> --dir <dirname>`, along with the type option already mentioned.
 
 ### 1.2 Initializing a Plance project in an existing directory
 > *AKA migrating a project to Plance*
-Sometimes you have an existing project and you want to use the advantage of plans. This is the reason why `plance init` exists. Issuing this command can be completed complemented with the following options:
+Sometimes you have an existing project and you want to use the advantage of plans. This is the reason why `plance init` exists. Issuing this command can be complemented with the following options:
 
 `plance init [--name name] [--create-source]`
 
