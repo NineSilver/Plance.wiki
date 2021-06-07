@@ -15,6 +15,7 @@ If you need a folder not to match the project name, use `plance new <project nam
 
 ### 1.2 Initializing a Plance project in an existing directory
 > *AKA migrating a project to Plance*
+
 Sometimes you have an existing project and you want to use the advantage of plans. This is the reason why `plance init` exists. Issuing this command can be complemented with the following options:
 
 `plance init [--name name] [--create-source]`
