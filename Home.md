@@ -20,7 +20,7 @@ Sometimes you have an existing project and you want to use the advantage of plan
 `plance init [--name name] [--create-source]`
 
 * `--name`: if present, the project name will be set to its value instead of the directory name. 
-* `--create-sauce`: if present, a new source directory will be created.
+* `--create-source`: if present, a new source directory will be created.
 
 ### 1.3 Deleting a project
 You probably haven't notice that Plance automatically saves the name and the path of the project in an internal config file (in its current phase of development, it actually doesn't). This is why `rm -r` is not equivalent to `plance delete`. It removes the given project from the config file. 
