@@ -24,6 +24,6 @@ Sometimes you have an existing project and you want to use the advantage of plan
 * `--create-source`: if present, a new source directory will be created.
 
 ### 1.3 Deleting a project
-You probably haven't notice that Plance automatically saves the name and the path of the project in an internal config file (in its current phase of development, it actually doesn't). This is why `rm -r` is not equivalent to `plance delete`. It removes the given project from the config file. 
+You probably haven't noticed that Plance automatically saves the name and the path of the project in an internal config file (in its current phase of development, it actually doesn't). This is why `rm -r` is not equivalent to `plance delete`. It removes the given project from the config file. 
 
 The delete subcommand is issued this way: `plance delete <path or name>`. It searches for the given path or name and removes it from the config. 
